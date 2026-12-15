@@ -6,8 +6,8 @@ ClassWire is an independent, multi-platform companion for Schoology, with native
 
 ## Projects
 
-- [ClassWire for iOS, iPadOS, and macOS](https://github.com/ClassWire/classwire-swiftui-for-schoology)
-- [ClassWire for Windows](https://github.com/ClassWire/classwire-winui-for-schoology)
+- [ClassWire for iOS, iPadOS, and macOS](https://github.com/tling0001/classwire-swiftui-for-schoology)
+- [ClassWire for Windows](https://github.com/tling0001/classwire-winui-for-schoology)
 - [ClassWire website](https://classwire.github.io/)
 
 ## Community
